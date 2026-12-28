@@ -5,7 +5,7 @@ set(CMAKE_C_STANDARD 23)
 
 if(MSVC)
     add_compile_options(/utf-8)
-endif()
+endif ()
 
 add_executable(NameSubmit WIN32 main.c resource.rc)
 
