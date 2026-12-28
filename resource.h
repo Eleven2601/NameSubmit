@@ -1,0 +1,7 @@
+#ifndef LEARN_RESOURCE_H
+#define LEARN_RESOURCE_H
+
+#define IDC_MAIN_ICON 1003
+#define IDR_JPG_BG 3001
+
+#endif //LEARN_RESOURCE_H
