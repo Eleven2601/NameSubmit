@@ -1,2 +1,2 @@
 # NameSubmit
-NameSubmit(Trail)
+NameSubmit(Trial)
