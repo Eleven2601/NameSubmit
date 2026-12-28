@@ -3,7 +3,7 @@ project(NameSubmit C RC)
 
 set(CMAKE_C_STANDARD 23)
 
-if(MSVC)
+if (MSVC)
     add_compile_options(/utf-8)
 endif ()
 
