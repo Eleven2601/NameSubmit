@@ -1,11 +1,10 @@
 # NameSubmit
-NameSubmit(Trail)
+NameSubmit(Trial)
 
 This project is written using pure Windows API.  
-The program does not accept any parameters.
-
+The program does not accept any parameters.  
 Unauthorized theft of
 ~~~bash
-/bg.png
+/bg.gng
 ~~~
-is strictly prohibited.
+is strictly prohibited
