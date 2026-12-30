@@ -6,5 +6,6 @@ The program does not accept any parameters.
 Unauthorized theft of
 ~~~bash
 /bg.png
+/config.ico
 ~~~
 is strictly prohibited
