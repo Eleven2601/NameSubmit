@@ -8,4 +8,4 @@ Unauthorized theft of
 /bg.png
 /config.ico
 ~~~
-is strictly prohibited
+is strictly prohibited.
